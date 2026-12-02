@@ -13,7 +13,7 @@ public class CurrentAppSimulator
 Defines methods and properties used to instantiate an object that you can use to get simulated license info during testing.
 
 > [!IMPORTANT]
-> The **CurrentAppSimulator** class has not been actively developed since Windows 10 and is now deprecated. It will stop working on Windows 10 and later starting January 12, 2027. After that date, calls to **CurrentAppSimulator** will fail at runtime. To test in-app purchases and trials, migrate to the [Windows.Services.Store](../windows.services.store/windows_services_store.md) namespace. For more information, see [In-app purchases and trials](/windows/uwp/monetize/in-app-purchases-and-trials).
+> **CurrentAppSimulator** is deprecated and might not work on all platforms. It will be removed from the Windows SDK starting in January 2027. Don't use it in new code. To add and test in-app purchases and trials, use the [Windows.Services.Store](../windows.services.store/windows_services_store.md) namespace instead. For more info, see [In-app purchases and trials](/windows/uwp/monetize/in-app-purchases-and-trials).
 
 > [!NOTE]
 > The other types in the [Windows.ApplicationModel.Store](windows_applicationmodel_store.md) namespace have not received new features since the initial release of Windows 10, but they remain supported and will continue to function. If your project targets **Windows 10 Anniversary Edition (10.0; Build 14393)** or a later release, we recommend that you use the [Windows.Services.Store](../windows.services.store/windows_services_store.md) namespace instead.
